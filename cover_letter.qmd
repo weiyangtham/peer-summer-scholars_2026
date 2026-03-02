@@ -1,0 +1,36 @@
+---
+format:
+  pdf:
+    documentclass: article
+    geometry:
+      - margin=1in
+    fontsize: 12pt
+    linestretch: 1.15
+---
+
+March 1, 2026
+
+PEER Center Summer Scholars Program
+
+Postsecondary Education & Economics Research (PEER) Center
+
+peercenter@american.edu
+
+**Re: PEER Summer Scholars**
+
+Dear Selection Committee,
+
+I am an economist working on how public research funding shapes knowledge production in universities through its effects on researchers' careers and the projects they pursue. 
+
+I am applying to the PEER Summer Scholars Program because, while my work is policy relevant, that alone does not guarantee policy impact. Research can only influence policy if its findings are translated, communicated, and brought to the attention of people in positions to use them. In addition, I am excited by the opportunity to learn more directly about the practical mechanics of legislating and policymaking. Understanding these processes strikes me as an important but often overlooked part of how institutions operate and decisions get made. 
+
+My recent research examines how the design and reliability of public research funding shape the research workforce and, in turn, knowledge production in universities. In a paper conditionally accepted at the *Review of Economics and Statistics*, I show that grant funding delays can disrupt the careers of research personnel, especially trainees, leading to their departure from the US and even science altogether. In complementary work forthcoming in the *American Economic Journal: Applied Economics*, I study how grant design shapes the kind of work researchers choose to pursue, finding limited treatment effects of grant structure on intended behavior and suggesting that selection effects may matter more for shaping the composition and direction of science.
+
+Because universities are central to research and training, I see this work as closely tied to higher education policy. Through the PEER Summer Scholars Program, I hope to sharpen how I communicate the findings of my existing work to policy audiences and to use what I learn about the policy process, and from the people directly involved in it, to generate ideas for future research.
+
+
+Sincerely,
+
+Wei Yang Tham
+
+University of Toronto
